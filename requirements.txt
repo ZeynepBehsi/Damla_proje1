@@ -1,0 +1,11 @@
+pandas
+openpyxl
+numpy
+matplotlib
+seaborn
+scikit-learn
+nltk
+transformers
+torch
+python-dotenv
+wordcloud
